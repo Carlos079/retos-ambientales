@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>¿Existe realmente el cambio climático? — Carlos Escorza & Javier Díaz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff;--text:#0b0b0b;--accent:#111827;--muted:#6b6b6b;--paper:#fafafa}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;color:var(--text);background:var(--paper);margin:0;line-height:1.6}
+    header{background:#111;color:#fff;padding:32px 20px;border-bottom:6px solid #000}
+    .container{max-width:1100px;margin:28px auto;padding:0 20px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .brand h1{font-family:Merriweather,serif;margin:0;font-weight:700;letter-spacing:-0.5px}
+    .byline{color:#cfcfcf;font-size:0.95rem}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .lead{background:#fff;padding:28px;border:1px solid #e6e6e6;box-shadow:0 6px 30px rgba(16,24,40,0.06)}
+    .lead h2{margin:0 0 8px;font-size:1.6rem}
+    .lead p{color:var(--muted);margin:0}
+    .cover{height:260px;background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop');background-size:cover;border-radius:4px;border:1px solid #e9e9e9}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:26px;margin-top:22px}
+    article{background:#fff;padding:24px;border:1px solid #e6e6e6}
+    aside{background:#fff;padding:20px;border:1px solid #e6e6e6}
+    h3{font-family:Merriweather,serif;margin-top:0}
+    .meta{color:var(--muted);font-size:0.9rem;margin-bottom:10px}
+    .card{padding:14px;border-left:4px solid #000;background:linear-gradient(180deg,#fff,#fbfbfb);margin-bottom:12px}
+    blockquote{margin:12px 0;padding:12px 16px;background:#f7f7f7;border-left:4px solid #111;font-style:italic}
+    .two-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    footer{padding:28px 20px;margin-top:28px;background:linear-gradient(180deg,#fff,#f6f6f6);border-top:1px solid #e6e6e6}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+    .btn{display:inline-block;padding:8px 12px;border:2px solid #111;background:#111;color:#fff;text-decoration:none;border-radius:4px;font-weight:700}
+    .sources{font-size:0.9rem;color:var(--muted)}
+    /* Galería de fotos a ancho completo en la barra derecha */
+/* Galería de fotos a ancho completo en la barra derecha */
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 18px;
+  width: 100%;
+}
+
+.photo-item {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.photo-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-item img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.caption {
+  font-size: 0.85rem;
+  color: #555;
+  text-align: center;
+  padding: 6px 8px 10px;
+  background: #fafafa;
+  border-top: 1px solid #eee;
+  font-style: italic;
+}
+
+    .chart{width:100%;height:160px;background:linear-gradient(180deg,#fff,#fcfcfc);display:flex;align-items:center;justify-content:center;border:1px solid #efefef}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div>
+        <h1>¿Existe realmente el cambio climático?</h1>
+        <div class="byline">Reportaje periodístico · Carlos Escorza & Javier Díaz</div>
+      </div>
+      <div style="margin-left:auto;text-align:right">
+        <div class="byline">Trabajo de la UD2: Retos Ambientales y Sociales</div>
+        <div style="margin-top:8px"><span style="font-size:0.9rem;background:#fff;color:#111;padding:6px 10px;border-radius:18px;font-weight:700">Estilo: Periodístico</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="lead">
+        <h2>Resumen ejecutivo</h2>
+        <p>Este trabajo investiga y explica con rigor si el cambio climático es un fenómeno real, medible y atribuible a la acción humana. Presentamos evidencias, métodos de verificación, análisis del consenso científico y revisamos posturas opuestas. El objetivo es llegar a conclusiones propias basadas en datos, no en ideologías.</p>
+      </div>
+      <aside>
+        <div class="cover"></div>
+        <div style="margin-top:12px"><strong>Autores</strong><div class="meta">Carlos Escorza · Javier Díaz</div></div>
+        <div style="margin-top:12px"><a class="btn" href="#conclusion">Leer conclusión</a></div>
+      </aside>
+    </section>
+
+    <div class="grid">
+      <article>
+        <h3>1. Definición inicial</h3>
+        <p>El <strong>cambio climático</strong> es una variación significativa y duradera de los patrones globales del clima, causada por factores naturales y, en el contexto actual, principalmente por la actividad humana. Estos cambios afectan temperaturas, lluvias, vientos, ecosistemas y los ciclos de carbono y agua. Su demostración científica proviene de datos objetivos que muestran tendencias sostenidas y coherentes.</p>
+        <p>Elementos que lo evidencian incluyen: el aumento de la temperatura media global, la intensificación de fenómenos meteorológicos extremos, el derretimiento de glaciares y casquetes polares, el incremento del nivel del mar y la acidificación de los océanos.</p>
+
+        <h3>2. Evidencias científicas</h3>
+        <div class="card">
+          <strong>A) Temperatura global</strong>
+          <p>Desde 1880, la temperatura promedio global ha aumentado alrededor de 1.2 °C. Los últimos diez años han sido los más cálidos desde que existen registros instrumentales, según NASA y NOAA. Este aumento no se distribuye de forma uniforme: el Ártico se calienta hasta cuatro veces más rápido que el promedio global, fenómeno conocido como <em>amplificación ártica</em>.</p>
+        </div>
+        <div class="card">
+          <strong>B) Concentración de CO₂</strong>
+          <p>La concentración atmosférica de dióxido de carbono ha pasado de 280 ppm en el siglo XIX a más de 420 ppm en 2025. Este gas, junto con el metano (CH₄) y el óxido nitroso (N₂O), atrapa calor en la atmósfera, generando un <em>efecto invernadero intensificado</em>. Los registros de núcleos de hielo muestran que nunca, en 800 000 años, los niveles de CO₂ habían sido tan altos.</p>
+        </div>
+        <div class="card">
+          <strong>C) Retroceso de glaciares y pérdida de hielo</strong>
+          <p>Imágenes satelitales y mediciones directas revelan que Groenlandia y la Antártida pierden cada año más de 400 gigatoneladas de hielo. Glaciares en los Andes, Alpes y Himalaya retroceden aceleradamente, afectando la disponibilidad de agua dulce para millones de personas. El nivel medio del mar ha subido unos 20 cm desde 1900 y se espera que aumente hasta 1 metro para finales de siglo si continúan las emisiones actuales.</p>
+        </div>
+        <div class="card">
+          <strong>D) Fenómenos extremos</strong>
+          <p>El aumento de la temperatura intensifica huracanes, incendios forestales, sequías y olas de calor. Según la Organización Meteorológica Mundial (OMM), el número de desastres naturales relacionados con el clima se ha quintuplicado desde 1970. En Europa y América Latina se registran olas de calor más frecuentes, con récords históricos de temperatura en 2024 y 2025.</p>
+        </div>
+
+        <h3>3. Análisis crítico: cómo se recogen y verifican los datos</h3>
+        <p>Los datos se obtienen mediante redes internacionales de estaciones meteorológicas, satélites de observación, boyas oceánicas y análisis de laboratorio. Se aplican protocolos de calibración y correcciones para eliminar errores instrumentales o sesgos locales. Cada conjunto de datos es revisado por diferentes centros de investigación, garantizando su fiabilidad y transparencia.</p>
+        <p>El <strong>IPCC</strong> (Panel Intergubernamental sobre Cambio Climático) coordina y revisa miles de estudios revisados por pares, lo que asegura consenso científico en torno a las conclusiones globales. Sin embargo, las proyecciones futuras dependen de variables socioeconómicas y tecnológicas, por lo que las incertidumbres sobre la magnitud exacta del cambio permanecen.</p>
+
+        <blockquote>«El 97% de los científicos climáticos coincide en que el calentamiento global observado es consecuencia directa de la actividad humana» — IPCC, 2023.</blockquote>
+
+        <h3>4. Visiones opuestas</h3>
+        <div class="two-cols">
+          <div>
+            <h4>a) Cambio climático causado por humanos</h4>
+            <p>Defendida por la comunidad científica. Sostiene que la quema de combustibles fósiles, la deforestación y la agricultura intensiva han elevado las concentraciones de gases de efecto invernadero, alterando el equilibrio energético del planeta. Modelos climáticos reproducen el calentamiento actual solo cuando incluyen emisiones humanas, no cuando consideran únicamente factores naturales.</p>
+          </div>
+          <div>
+            <h4>b) Causas naturales o cíclicas</h4>
+            <p>Algunos grupos escépticos argumentan que el clima siempre ha cambiado por causas naturales: variaciones en la órbita terrestre (ciclos de Milankovitch), erupciones volcánicas o fluctuaciones solares. Si bien estos factores influyen, los estudios indican que no explican el rápido calentamiento actual ni la velocidad de cambio observada en apenas un siglo.</p>
+          </div>
+        </div>
+
+        <h3>5. Consecuencias sociales y ecológicas</h3>
+        <p>El cambio climático ya impacta la salud humana, la agricultura y los ecosistemas. La FAO advierte que el rendimiento de cultivos básicos como el trigo y el maíz disminuirá un 10% por cada grado adicional de calentamiento. Los océanos se acidifican, afectando corales y especies marinas. Millones de personas están expuestas a migraciones climáticas debido a inundaciones y sequías.</p>
+
+        <h3 id="conclusion">6. Conclusión personal</h3>
+        <p>Tras revisar la evidencia científica y las fuentes disponibles, afirmamos que el cambio climático se puede demostrar científicamente. Existen múltiples líneas de evidencia verificadas y coherentes que muestran un calentamiento global sin precedentes en la era moderna. Los datos de temperatura, gases de efecto invernadero, pérdida de hielo y fenómenos extremos lo confirman de manera sólida.</p>
+        <p>Las discrepancias se centran más en las <em>respuestas políticas</em> o en los <em>ritmos de adaptación</em> que en la realidad física del fenómeno. Por tanto, más allá del debate ideológico, los hechos científicos son claros: el cambio climático es real, y su origen principal está en la actividad humana.</p>
+        <p><em>Reflexión final:</em> Negar la existencia del cambio climático no lo detiene; comprenderlo y actuar con base en la ciencia es el primer paso para mitigar sus efectos y construir un futuro sostenible.</p>
+      </article>
+
+      <aside>
+        <h3>Fuentes y recursos</h3>
+        <ul class="sources">
+          <li><a href="https://www.ipcc.ch/" target="_blank">IPCC (2023): 6º Informe de Evaluación</a></li>
+          <li><a href="https://climate.nasa.gov/" target="_blank">NASA Climate Data</a></li>
+          <li><a href="https://www.noaa.gov/" target="_blank">NOAA: Observaciones Globales</a></li>
+          <li><a href="https://public.wmo.int/" target="_blank">Organización Meteorológica Mundial</a></li>
+          <li><a href="https://www.csic.es/" target="_blank">CSIC: Estudios Climáticos en España</a></li>
+        </ul>
+        <div class="chart">
+          <svg width="100%" height="120" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+            <polyline fill="none" stroke="#111" stroke-width="3" points="10,100 50,85 90,72 130,60 170,47 210,35 250,27 290,20"/>
+            <text x="10" y="18" font-size="10" fill="#555">Tendencia global de temperatura (1880–2025)</text>
+          </svg>
+        </div>
+        <div class="photo-grid">
+  <div class="photo-item">
+    <img src="img/Deshielo.jpg" alt="Glaciar derritiéndose">
+    <div class="caption">Deshielo de glaciares en el Ártico</div>
+  </div>
+  <div class="photo-item">
+    <img src="img/Fuegos.jpg" alt="Incendios forestales">
+    <div class="caption">Incendios forestales más frecuentes e intensos</div>
+  </div>
+  <div class="photo-item">
+    <img src="img/Agrietamientos.jpg" alt="Sequía y tierra agrietada">
+    <div class="caption">Sequías prolongadas en regiones agrícolas</div>
+  </div>
+  <div class="photo-item">
+    <img src="img/Empresas.jpg" alt="Ola de calor urbano">
+    <div class="caption">Contaminación empresarial</div>
+  </div>
+  <div class="photo-item">
+    <img src="img/Inundaciones.jpg" alt="Tormenta y contaminación">
+    <div class="caption">Tormentas e inundaciones más destructivas</div>
+  </div>
+</div>
+
+      </aside>
+    </div>
+
+    <footer>
+      <div class="container">
+        <strong>Trabajo elaborado por Carlos Escorza & Javier Díaz</strong>
+        <p class="sources">Unidad Didáctica 2 — Retos Ambientales y Sociales. Datos procedentes de IPCC, NASA, NOAA, CSIC, OMM y publicaciones científicas revisadas por pares.</p>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
